@@ -1,0 +1,45 @@
+.news {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #020617;
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    border-radius: 18px;
+    padding: 22px;
+    cursor: pointer;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #4c8cff;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 14px;
+    margin-bottom: 18px;
+}
+
+.card h6 {
+    margin: 0 0 12px;
+    font-size: 1.05rem;
+    line-height: 1.4;
+    color: #f8fafc;
+}
+
+.card p {
+    margin: 0;
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+@media (max-width: 620px) {
+    .news {
+        grid-template-columns: 1fr;
+    }
+}

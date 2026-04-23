@@ -1,0 +1,98 @@
+/* Sahifa uchun umumiy sozlamalar */
+body {
+    background-color: #121212; /* To'q fon */
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 40px 20px;
+}
+
+/* Kartalarni o'rab turuvchi grid konteyner */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px; /* Kartalar orasidagi masofa */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Har bir yangilik kartasi (Card) */
+.news-card {
+    background: #1e1e1e; /* Karta foni rasmda biroz ochroq qora */
+    border-radius: 4px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Sichqoncha ustiga kelganda effekt */
+.news-card:hover {
+    background: #252525;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Rasm konteyneri */
+.image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 180px; /* Rasm balandligi */
+}
+
+.news-image {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-bottom: 2px solid #333;
+}
+
+/* Matnlar joylashgan qism */
+.content-area {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Sana stili */
+.news-date {
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Sarlavha stili */
+.news-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #ffffff;
+    margin: 0;
+    /* Sarlavha 2 qatordan oshsa "..." qilib qo'yish */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+
+.news-description {
+    font-size: 14px;
+    color: #aaa;
+    line-height: 1.6;
+}
+.container{
+display: flex;
+gap: 26px;
+flex-wrap: wrap;
+    justify-content: center;
+    padding-left: 50px;
+}
+.card1{
+    width: 350px;
+    height: 350px;
+    background-color: #1A1D1F;
+
+}
